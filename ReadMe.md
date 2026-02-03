@@ -1,5 +1,5 @@
 # No Needles Attached Supplementary Material
-This folder contains the supplementary material for the CHI submission *"No Needles Attached: Inferring Energy Metabolism Zones and Lactate Accumulation from Touchscreen Input"*.
+This folder contains the supplementary material for the submission *"No Needles Attached: Inferring Energy Metabolism Zones and Lactate Accumulation from Touchscreen Input"*.
 
 # Data
 The **/data** folder contains the raw data of the data collection study. It contains three files **all_task.tsv**, **all_imu.tsv**, and **all_touchscreen.tsv**. Like the name suggests, the first file contains tracing task-related data, while the other two log the IMU and touchscreen data, respectively. To match the three files, use *participant_id*, *swipe_id*, and *file_id* to match the respective entries. *Participant_id* is used to determine the participant. *File_id* is a unique identifier for the session, while *swipe_id* is a unique swipe identifier. Since the IMU and touchscreen file contain continuous logging, it’s best to iterate over **all_task.tsv** and crawl the other files respectively.
